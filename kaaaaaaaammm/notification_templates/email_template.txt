@@ -1,5 +1,0 @@
-Subject: [ALERT] Security Playbook Executed: {playbook_name}
-
-Hi Team,
-A playbook run has completed with status: {status}.
-Timestamp: {timestamp}

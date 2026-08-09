@@ -1,9 +1,0 @@
-schedules:
-  - playbook_id: "phishing_playbook"
-    interval: "hourly"
-  - playbook_id: "malware_response"
-    interval: "daily"
-
-notifications:
-  email_template: "notification_templates/email_template.txt"
-  slack_template: "notification_templates/slack_template.json"

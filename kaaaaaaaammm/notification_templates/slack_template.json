@@ -1,5 +1,0 @@
-{
-  "alert": "Security Playbook Triggered",
-  "status": "{status}",
-  "timestamp": "{timestamp}"
-}
