@@ -1,0 +1,26 @@
+==========================================
+      PHISHING RESPONSE PLAYBOOK v1.0
+==========================================
+Input Sender: security@paypal.com
+Subject     : Urgent: Verify Your Account
+
+STEP 1: Extracting indicators...
+ -> Domain: paypal.com
+ -> URLs  : ['http://evil-site.com/login']
+ -> Hash  : d41d8cd98f00b204e9800998ecf8427e
+
+STEP 2: Checking reputation...
+
+STEP 3: Calculating risk score...
+ -> Total Risk Score: 90/100
+    - Domain in local blacklist (+40)
+    - Suspicious URL found (+30)
+    - Known malware hash matched (+50)
+
+STEP 4: Decision & Action...
+ Decision: HIGH RISK - Auto-Quarantine & Block Sender
+ Executed action successfully: HIGH RISK - Auto-Quarantine & Block Sender
+
+STEP 5: Audit Logging...
+ Logged run details to playbook.log
+==========================================

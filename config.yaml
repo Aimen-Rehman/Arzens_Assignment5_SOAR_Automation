@@ -1,0 +1,18 @@
+vt_api_key: "YOUR_VIRUSTOTAL_API_KEY_HERE"
+
+thresholds:
+  high_risk: 70
+  medium_risk: 40
+
+risk_weights:
+  bad_domain: 40
+  malicious_url: 30
+  malware_hash: 50
+  keyword: 10
+
+notification:
+  security_email: "security-team@company.com"
+
+files:
+  blacklist: "blacklist_domains.txt"
+  hashes: "malware_hashes.txt"python phishing_playbook.py --input-file sample_email.json

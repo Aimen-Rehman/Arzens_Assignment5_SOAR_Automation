@@ -1,0 +1,7 @@
+{
+  "sender": "security@paypal.com",
+  "subject": "Urgent: Verify Your Account",
+  "body": "Click here to verify your details: http://evil-site.com/login urgently",
+  "attachment_hash": "d41d8cd98f00b204e9800998ecf8427e",
+  "reported_by": "employee@company.com"
+}
